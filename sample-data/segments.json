@@ -1,0 +1,27 @@
+[
+  {
+    "segment": "Biotech, pharma, and medical device manufacturing",
+    "fit_reason": "Regulated production environments value controls reliability, documentation, and audit-ready execution.",
+    "apollo_keywords": ["GMP", "manufacturing engineering", "facilities engineering", "automation", "validation"],
+    "recommended_titles": ["Director Facilities and Engineering", "Director Manufacturing Engineering", "Site Director", "VP Operations"]
+  },
+  {
+    "segment": "Water, wastewater, beverage, and liquid process",
+    "fit_reason": "Process continuity, SCADA visibility, and local field support create a strong regional wedge.",
+    "apollo_keywords": ["SCADA", "process control", "water treatment", "plant operations", "instrumentation"],
+    "recommended_titles": ["Plant Manager", "Director of Operations", "Director Engineering", "Maintenance Manager"]
+  },
+  {
+    "segment": "Semiconductor and electronics manufacturing",
+    "fit_reason": "High-cost downtime and facilities complexity make controls reliability valuable.",
+    "apollo_keywords": ["facilities", "automation", "equipment engineering", "manufacturing engineering", "controls"],
+    "recommended_titles": ["Head of Facilities", "Director Manufacturing Engineering", "Facilities Engineering Director"]
+  },
+  {
+    "segment": "OEM machine builders",
+    "fit_reason": "Backlog spikes create demand for controls engineering, panel builds, and repeatable machine control packages.",
+    "apollo_keywords": ["OEM", "machine builder", "panel shop", "controls engineering", "automation"],
+    "recommended_titles": ["VP Engineering", "Director Operations", "Engineering Manager", "General Manager"]
+  }
+]
+

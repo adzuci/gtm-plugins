@@ -1,0 +1,27 @@
+[
+  {
+    "persona": "Economic buyer",
+    "titles": ["VP Operations", "Site Director", "General Manager", "Executive Director Operations"],
+    "apollo_search_guidance": "Use these titles first when building an ABM list. They can sponsor budget and cross-functional vendor selection.",
+    "public_output_rule": "Publish title and function only unless names are explicitly approved."
+  },
+  {
+    "persona": "Engineering buyer",
+    "titles": ["Director of Engineering", "Head of Engineering Services", "Director Manufacturing Engineering", "Director Facilities and Engineering"],
+    "apollo_search_guidance": "This is usually the best first persona for controls modernization, panel capacity, and plant reliability projects.",
+    "public_output_rule": "No direct dials, emails, or raw Apollo contact IDs in public outputs."
+  },
+  {
+    "persona": "Facilities and maintenance buyer",
+    "titles": ["Head of Facilities", "Facilities Engineering Director", "Facilities and Maintenance Director", "Maintenance Engineering Manager"],
+    "apollo_search_guidance": "Use for SCADA, plant uptime, panel shop overflow, and maintenance modernization campaigns.",
+    "public_output_rule": "Role-level maps are safe; person-level exports stay private."
+  },
+  {
+    "persona": "Technical influencer",
+    "titles": ["Controls Engineer", "Automation Engineer", "Validation Engineer", "Instrumentation and Controls Engineer"],
+    "apollo_search_guidance": "Use as influencers after mapping budget owners. Do not lead a decision-maker list with this group unless the user asks for implementers.",
+    "public_output_rule": "Mention as influencer roles only."
+  }
+]
+
