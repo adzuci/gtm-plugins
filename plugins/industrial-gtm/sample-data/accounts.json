@@ -1,73 +1,130 @@
 [
   {
-    "account": "IDEXX",
-    "domain": "idexx.com",
+    "account": "Northwind Diagnostics",
+    "domain": "northwind-diagnostics.example",
     "segment": "Life sciences and diagnostics manufacturing",
     "why_target": "Regional manufacturing footprint with strong fit for facilities, engineering, and process reliability messaging.",
-    "first_roles_to_search": ["VP Operations", "Director of Engineering", "Director Operations", "Director Global Facilities Engineering"]
+    "first_roles_to_search": [
+      "VP Operations",
+      "Director of Engineering",
+      "Director Operations",
+      "Director Global Facilities Engineering"
+    ],
+    "fictional": true
   },
   {
-    "account": "Lonza",
-    "domain": "lonza.com",
+    "account": "Harborline Biologics",
+    "domain": "harborline-biologics.example",
     "segment": "Biopharma CDMO",
     "why_target": "Process-heavy regulated manufacturing where engineering services, maintenance, and operations leadership are relevant.",
-    "first_roles_to_search": ["Head of Engineering Services", "Director of Operations", "Director Manufacturing Science and Technology", "Facilities and Maintenance Director"]
+    "first_roles_to_search": [
+      "Head of Engineering Services",
+      "Director of Operations",
+      "Director Manufacturing Science and Technology",
+      "Facilities and Maintenance Director"
+    ],
+    "fictional": true
   },
   {
-    "account": "Thermo Fisher Scientific",
-    "domain": "thermofisher.com",
+    "account": "Calder Ridge Scientific",
+    "domain": "calder-ridge-scientific.example",
     "segment": "Life sciences manufacturing",
     "why_target": "Large distributed manufacturing organization with site-level facilities, engineering, and manufacturing leaders.",
-    "first_roles_to_search": ["Head of Facilities and Engineering", "Director Manufacturing Engineering", "Site Director", "General Manager"]
+    "first_roles_to_search": [
+      "Head of Facilities and Engineering",
+      "Director Manufacturing Engineering",
+      "Site Director",
+      "General Manager"
+    ],
+    "fictional": true
   },
   {
-    "account": "Moderna",
-    "domain": "modernatx.com",
+    "account": "Tessaly Therapeutics",
+    "domain": "tessaly-therapeutics.example",
     "segment": "Biotech manufacturing",
     "why_target": "Strong fit for facilities, engineering, manufacturing, and instrumentation/control leadership.",
-    "first_roles_to_search": ["Director Facilities and Engineering", "Executive Director Operations", "Director Manufacturing", "Director Engineering Instrumentation and Controls"]
+    "first_roles_to_search": [
+      "Director Facilities and Engineering",
+      "Executive Director Operations",
+      "Director Manufacturing",
+      "Director Engineering Instrumentation and Controls"
+    ],
+    "fictional": true
   },
   {
-    "account": "BlueTriton / Poland Spring style operations",
-    "domain": "example-beverage-operator.invalid",
+    "account": "Clearbrook Springs Bottling",
+    "domain": "clearbrook-springs.example",
     "segment": "Beverage and liquid process",
     "why_target": "SCADA, pump, plant telemetry, and process continuity needs create a local-service wedge.",
-    "first_roles_to_search": ["Plant Manager", "Director Operations", "Maintenance Engineering Manager", "Controls Manager"]
+    "first_roles_to_search": [
+      "Plant Manager",
+      "Director Operations",
+      "Maintenance Engineering Manager",
+      "Controls Manager"
+    ],
+    "fictional": true
   },
   {
-    "account": "Analog Devices",
-    "domain": "analog.com",
+    "account": "Granite Signal Semiconductor",
+    "domain": "granite-signal.example",
     "segment": "Semiconductor and electronics manufacturing",
     "why_target": "Facilities uptime and manufacturing engineering needs align with controls reliability messaging.",
-    "first_roles_to_search": ["Director Manufacturing Engineering", "Facilities Engineering Director", "Site Operations Director"]
+    "first_roles_to_search": [
+      "Director Manufacturing Engineering",
+      "Facilities Engineering Director",
+      "Site Operations Director"
+    ],
+    "fictional": true
   },
   {
-    "account": "Entegris",
-    "domain": "entegris.com",
+    "account": "Ardent Process Materials",
+    "domain": "ardent-process-materials.example",
     "segment": "Advanced materials and semiconductor supply chain",
     "why_target": "Process-heavy facilities and manufacturing environments with high reliability requirements.",
-    "first_roles_to_search": ["Director Engineering", "Director Operations", "Facilities Director", "Manufacturing Engineering Manager"]
+    "first_roles_to_search": [
+      "Director Engineering",
+      "Director Operations",
+      "Facilities Director",
+      "Manufacturing Engineering Manager"
+    ],
+    "fictional": true
   },
   {
-    "account": "Waters",
-    "domain": "waters.com",
+    "account": "Kestrel Analytical Instruments",
+    "domain": "kestrel-analytical.example",
     "segment": "Scientific instruments and life sciences",
     "why_target": "Manufacturing and engineering leaders are likely to care about production reliability and line modernization.",
-    "first_roles_to_search": ["Director Manufacturing", "Director Engineering", "Facilities Engineering Director"]
+    "first_roles_to_search": [
+      "Director Manufacturing",
+      "Director Engineering",
+      "Facilities Engineering Director"
+    ],
+    "fictional": true
   },
   {
-    "account": "Boston Scientific",
-    "domain": "bostonscientific.com",
+    "account": "Marlowe Medical Devices",
+    "domain": "marlowe-medical.example",
     "segment": "Medical device manufacturing",
     "why_target": "Regulated production, validation, and facilities support create relevant use cases.",
-    "first_roles_to_search": ["Director Manufacturing Engineering", "Site Director", "Director Facilities", "Operations Director"]
+    "first_roles_to_search": [
+      "Director Manufacturing Engineering",
+      "Site Director",
+      "Director Facilities",
+      "Operations Director"
+    ],
+    "fictional": true
   },
   {
-    "account": "Insulet",
-    "domain": "insulet.com",
+    "account": "Pinecrest Infusion Systems",
+    "domain": "pinecrest-infusion.example",
     "segment": "Medical device manufacturing",
     "why_target": "Automation, process reliability, and validated manufacturing fit an industrial controls partner.",
-    "first_roles_to_search": ["Director Manufacturing", "Director Engineering", "Facilities Engineering Lead", "Site Operations Director"]
+    "first_roles_to_search": [
+      "Director Manufacturing",
+      "Director Engineering",
+      "Facilities Engineering Lead",
+      "Site Operations Director"
+    ],
+    "fictional": true
   }
 ]
-

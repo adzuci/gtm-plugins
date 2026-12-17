@@ -1,11 +1,10 @@
 # Agent Instructions
 
-This is a public example plugin. Keep outputs sanitized.
+This is a public example repository. Keep everything in it fictional and safe to publish.
 
-- Do not add emails, phone numbers, or raw Apollo exports.
-- Do not reveal the original private company name behind the masked example.
-- Use `Example Industrial Controls Co.` for the example customer.
-- Prefer role-level buyer maps over named people in public files.
-- If using Apollo live data, ask before enrichment actions that spend credits.
-- Default to senior/site decision makers for ABM tasks; list practitioners only as influencers.
-
+- Use `Example Industrial Controls Co.` for the example company and fictional names with `.example` domains for target accounts.
+- Do not add real company names, people, emails, phone numbers or raw platform exports.
+- Prefer role-level buyer maps over named people.
+- Before any action that spends credits, state the count and the maximum credits and wait for a yes.
+- Default to senior and site decision makers for account-based work; list practitioners only as influencers.
+- Run `python3 scripts/validate.py` and `python3 -m unittest discover tests` before committing.

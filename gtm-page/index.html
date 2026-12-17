@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Apollo Industrial GTM Playbook</title>
+  <title>GTM Plugins - industrial controls GTM playbook</title>
   <style>
     :root {
       --ink: #151515;
@@ -92,6 +92,8 @@
     .callout p { margin: 0; color: #d8d8d8; }
     .callout code { color: var(--sun); white-space: normal; }
     footer { padding: 36px 0; color: var(--muted); }
+    footer a, .section-copy a { color: var(--teal); font-weight: 700; }
+    .section-copy code { background: #eef3ee; border-radius: 4px; padding: 1px 5px; }
     @media (max-width: 900px) {
       .hero, .two, .callout { grid-template-columns: 1fr; }
       .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -107,15 +109,15 @@
   <header>
     <div class="wrap hero">
       <div>
-        <div class="eyebrow">GTME-style public playbook</div>
-        <h1>Apollo for industrial controls GTM</h1>
-        <p>A public, sanitized playbook for a company like Example Industrial Controls Co. to use Apollo and Claude for ICP selection, account targeting, enrichment discipline, and decision-maker mapping.</p>
+        <div class="eyebrow">Public example playbook</div>
+        <h1>Industrial controls GTM playbook</h1>
+        <p>A public example playbook for a fictional company, Example Industrial Controls Co., using a sales-intelligence platform and Claude for ICP selection, account targeting, enrichment discipline, and decision-maker mapping.</p>
       </div>
       <div class="hero-grid" aria-label="GTM summary metrics">
         <div class="metric"><strong>4</strong><span>Best-fit manufacturing segments.</span></div>
-        <div class="metric"><strong>10</strong><span>Example target accounts or account archetypes.</span></div>
-        <div class="metric"><strong>4</strong><span>Claude skills included in the plugin repo.</span></div>
-        <div class="metric"><strong>0</strong><span>Emails, phone numbers, or private customer names.</span></div>
+        <div class="metric"><strong>10</strong><span>Fictional example target accounts.</span></div>
+        <div class="metric"><strong>4</strong><span>Skills in the industrial GTM plugin.</span></div>
+        <div class="metric"><strong>0</strong><span>Emails, phone numbers, or real company names.</span></div>
       </div>
     </div>
   </header>
@@ -126,7 +128,7 @@
       <a href="#segments">Segments</a>
       <a href="#accounts">Accounts</a>
       <a href="#buyers">Buyers</a>
-      <a href="#workflow">Apollo Workflow</a>
+      <a href="#workflow">Workflow</a>
       <a href="#messaging">Messaging</a>
       <a href="#skills">Skills</a>
       <a href="#safety">Safety</a>
@@ -141,8 +143,8 @@
         <div class="cards">
           <article class="card"><h3>Company type</h3><p>Regional industrial controls, panel fabrication, SCADA, PLC, and field support provider.</p></article>
           <article class="card"><h3>Best motion</h3><p>Account-based outbound into site, facilities, engineering, and manufacturing leadership.</p></article>
-          <article class="card"><h3>Apollo role</h3><p>Validate segment density, build account shortlists, enrich accounts, and map senior buyers.</p></article>
-          <article class="card"><h3>Claude role</h3><p>Turn Apollo records into crisp ICP, account, buyer, and messaging artifacts.</p></article>
+          <article class="card"><h3>Platform role</h3><p>Validate segment density, build account shortlists, enrich accounts, and map senior buyers.</p></article>
+          <article class="card"><h3>Claude role</h3><p>Turn platform records into ICP, account, buyer, and messaging artifacts.</p></article>
         </div>
       </div>
     </section>
@@ -152,7 +154,7 @@
         <h2>Target Segments</h2>
         <p class="section-copy">Start where controls, compliance, uptime, and local responsiveness create urgent pains.</p>
         <table>
-          <thead><tr><th>Segment</th><th>Why it fits</th><th>Apollo keywords</th><th>First buyer titles</th></tr></thead>
+          <thead><tr><th>Segment</th><th>Why it fits</th><th>Search keywords</th><th>First buyer titles</th></tr></thead>
           <tbody>
             <tr><td>Biotech, pharma, medical device</td><td>Regulated environments need validated controls and documentation.</td><td>GMP, validation, manufacturing engineering, facilities engineering</td><td>Director Facilities and Engineering, Site Director, VP Operations</td></tr>
             <tr><td>Water, wastewater, beverage, liquid process</td><td>SCADA visibility, plant telemetry, and process continuity matter.</td><td>SCADA, process control, plant operations, instrumentation</td><td>Plant Manager, Director Operations, Maintenance Manager</td></tr>
@@ -166,10 +168,10 @@
     <section id="accounts">
       <div class="wrap">
         <h2>Account Shortlist</h2>
-        <p class="section-copy">Use these as example account patterns, then validate with Apollo against your actual region and service radius.</p>
+        <p class="section-copy">These accounts are fictional. Use them as patterns, then validate real accounts in the platform against your region and service radius.</p>
         <div class="two">
-          <article class="wide-card"><span class="badge">First enrichment batch</span><h3>IDEXX, Lonza, Thermo Fisher Scientific, Moderna</h3><p>These illustrate regulated, process-heavy manufacturing environments where facilities, engineering, and operations leaders are likely relevant.</p></article>
-          <article class="wide-card"><span class="badge">Next lookalikes</span><h3>BlueTriton-style plants, Analog Devices, Entegris, Waters, Boston Scientific, Insulet</h3><p>Use Apollo to confirm regional presence, manufacturing keywords, and visible decision-maker titles before people enrichment.</p></article>
+          <article class="wide-card"><span class="badge">First enrichment batch</span><h3>Northwind Diagnostics, Harborline Biologics, Calder Ridge Scientific, Tessaly Therapeutics</h3><p>These illustrate regulated, process-heavy manufacturing environments where facilities, engineering, and operations leaders are likely relevant.</p></article>
+          <article class="wide-card"><span class="badge">Next lookalikes</span><h3>Clearbrook Springs Bottling, Granite Signal Semiconductor, Ardent Process Materials, Kestrel Analytical Instruments, Marlowe Medical Devices, Pinecrest Infusion Systems</h3><p>Confirm regional presence, manufacturing keywords, and visible decision-maker titles before people enrichment.</p></article>
         </div>
       </div>
     </section>
@@ -177,7 +179,7 @@
     <section id="buyers">
       <div class="wrap">
         <h2>Buyer Map</h2>
-        <p class="section-copy">The key correction from the source session: do not stop at practitioners. For ABM, lead with senior/site leaders and use controls engineers as influencers.</p>
+        <p class="section-copy">Do not stop at practitioners. For ABM, lead with senior/site leaders and use controls engineers as influencers.</p>
         <table>
           <thead><tr><th>Priority</th><th>Buyer type</th><th>Search titles</th><th>Why they matter</th></tr></thead>
           <tbody>
@@ -192,10 +194,10 @@
 
     <section id="workflow">
       <div class="wrap">
-        <h2>Apollo Workflow</h2>
-        <p class="section-copy">A five-step motion for using Apollo without wasting enrichment credits.</p>
+        <h2>Workflow</h2>
+        <p class="section-copy">A five-step motion that does not waste enrichment credits. Before any step that spends credits, Claude states the count and the maximum credits and waits for a yes.</p>
         <div class="flow">
-          <article class="step"><b>1</b><h3>Map ICP</h3><p>Translate services into Apollo filters and manufacturing segments.</p></article>
+          <article class="step"><b>1</b><h3>Map ICP</h3><p>Translate services into search filters and manufacturing segments.</p></article>
           <article class="step"><b>2</b><h3>Build universe</h3><p>Create 50 candidate accounts with region, industry, and keyword filters.</p></article>
           <article class="step"><b>3</b><h3>Score accounts</h3><p>Rank by process intensity, local fit, and visible leadership.</p></article>
           <article class="step"><b>4</b><h3>Enrich companies</h3><p>Confirm firmographics before spending people credits.</p></article>
@@ -219,11 +221,11 @@
     <section id="skills">
       <div class="wrap">
         <h2>Plugin Skills</h2>
-        <p class="section-copy">Install the repo as a Claude plugin or copy individual skills into `.claude/skills`.</p>
+        <p class="section-copy">Add the repository as a plugin marketplace in Claude Code, or copy the skill folders into <code>.claude/skills</code>. Steps are in the <a href="https://github.com/adzuci/gtm-plugins#install">README</a>.</p>
         <table>
           <thead><tr><th>Skill</th><th>Use it for</th><th>Output</th></tr></thead>
           <tbody>
-            <tr><td>industrial-icp-map</td><td>Segment selection and ICP shaping</td><td>Ranked segment map with Apollo filters</td></tr>
+            <tr><td>industrial-icp-map</td><td>Segment selection and ICP shaping</td><td>Ranked segment map with search filters</td></tr>
             <tr><td>account-shortlist</td><td>Target account list creation</td><td>Prioritized accounts and enrichment batch</td></tr>
             <tr><td>enrichment-plan</td><td>Credit-conscious enrichment workflow</td><td>Stop/go plan and export fields</td></tr>
             <tr><td>decision-maker-map</td><td>Buyer list cleanup</td><td>Senior buyer map with influencer roles</td></tr>
@@ -237,7 +239,7 @@
         <div class="callout">
           <div>
             <h2>Public-safe by default</h2>
-            <p>This page and repo intentionally omit emails, phones, raw Apollo IDs, direct dials, and the original private company name.</p>
+            <p>This page and repo intentionally omit emails, phones, direct dials, raw platform IDs and real company names.</p>
           </div>
           <code>Publish account strategy. Keep contact data private.</code>
         </div>
@@ -246,7 +248,7 @@
   </main>
 
   <footer>
-    <div class="wrap">Apollo Industrial GTM Plugin - public sample data only. This is an unofficial personal example. It is not affiliated with, endorsed by or sponsored by Apollo.io or the author's employer, and the views and examples are the author's own.</div>
+    <div class="wrap"><a href="https://github.com/adzuci/gtm-plugins">GTM Plugins</a> - fictional sample data only. Unofficial personal example written against the Apollo.io sales-intelligence platform. Not affiliated with, endorsed by or sponsored by Apollo.io or any other company; the views and examples are the author's own.</div>
   </footer>
 </body>
 </html>
