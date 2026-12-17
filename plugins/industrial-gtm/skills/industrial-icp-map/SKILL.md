@@ -1,58 +1,53 @@
 ---
 name: industrial-icp-map
-description: Build an ICP and segment map for a regional industrial controls or automation company using Apollo. Use when the user asks who such a company should market to, which manufacturing segments to target, or how to turn capabilities into an outbound market map.
+description: Use when someone asks which manufacturing segments a regional industrial controls or automation company should target, or how to turn its capabilities into searchable market segments.
 ---
 
 # Industrial ICP Map
 
-Use this skill to translate a regional industrial controls company's capabilities into Apollo-searchable market segments.
+Turn a controls company's capabilities into three to five ranked segments with search filters for a sales-intelligence platform.
 
 ## Inputs
 
-Ask for or infer:
+Ask for anything missing; do not guess the first two.
 
-- geography served
-- core services: PLC, SCADA, UL panel fabrication, controls engineering, validation, maintenance, field support
-- target company size
-- industries already served
-- whether the motion is local services, project work, panel overflow, or strategic automation modernization
+- Geography served.
+- Core services (PLC, SCADA, UL panel fabrication, controls engineering, validation, field support).
+- Target company size.
+- Industries already served.
+- Motion: local service, project work, panel overflow, or modernization.
 
-If the user references the example package, use `sample-data/segments.json`.
+With no live platform access, or for a demo, read `sample-data/segments.json` in this plugin and say the result is sample data.
 
-## Workflow
+## Steps
 
 1. Summarize the company's capabilities in one sentence.
-2. Pick 3-5 manufacturing segments where downtime, documentation, compliance, or local support matter.
-3. Convert each segment into Apollo filters:
-   - industry terms
-   - geography
-   - employee ranges
-   - company keywords
-   - buyer titles
-4. Sanity-check whether each segment should have visible engineering, facilities, operations, and manufacturing leadership.
-5. Rank segments by:
-   - pain intensity
-   - local/regional fit
-   - title density
-   - project urgency
-   - ability to write a specific message
+2. Pick three to five segments where downtime, documentation, compliance or local support are expensive problems.
+3. Write each segment as search filters: industry terms, geography, employee range, company keywords, buyer titles.
+4. Check that each segment should have visible engineering, facilities, operations and manufacturing leadership.
+5. Rank by pain intensity, regional fit, title density, project urgency, and whether a specific message can be written.
 
-## Output Format
+## Output
 
-Return:
-
-| Segment | Why it fits | Apollo filters | First buyer titles | Campaign angle |
+| Segment | Why it fits | Search filters | First buyer titles | Campaign angle |
 |---|---|---|---|---|
 
-Then add:
+Then three short lines: `Best first wedge`, `Segments to avoid for now`, `Validation plan`.
 
-- `Best first wedge`
-- `Segments to avoid for now`
-- `Apollo validation plan`
+## Example
 
-## Rules
+Request: "We build UL panels and do PLC and SCADA work within two hours of Portland, Maine. Who should we market to?"
 
-- Do not make generic "manufacturing" the only answer.
-- Favor regulated/process-heavy environments when the company has controls, SCADA, and panel capability.
-- If the user asks for public output, mask private customer names and remove emails/phones.
+| Segment | Why it fits | Search filters | First buyer titles | Campaign angle |
+|---|---|---|---|---|
+| Biotech and medical device manufacturing | Regulated plants need documented, validated controls | Maine and New Hampshire; 200-5,000 employees; GMP, validation, facilities engineering | Director Facilities and Engineering, Site Director | Validated modernization |
+| Water, beverage and liquid process | SCADA visibility and fast local support matter | Same region; 50-2,000 employees; SCADA, process control | Plant Manager, Maintenance Manager | Regional response |
 
+Best first wedge: biotech and medical device plants. Segments to avoid for now: general discrete manufacturing. Validation plan: run one company search per segment and count the accounts returned before choosing.
+
+## Stop conditions
+
+- This skill plans and searches only. It never enriches.
+- If a step would spend credits, stop and hand off to `enrichment-plan`.
+- Do not return "manufacturing" as the only segment; ask for the missing inputs instead.
+- Keep real customer names, emails and phone numbers out of anything meant to be shared.
