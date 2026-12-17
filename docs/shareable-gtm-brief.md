@@ -67,3 +67,6 @@ CTA: "Worth comparing notes on where controls reliability or panel capacity is s
 - Private notes about a specific company or prior session
 - Full contact names unless they are already approved for public use
 
+---
+
+This is an unofficial personal example. It is not affiliated with, endorsed by or sponsored by Apollo.io or the author's employer, and the views and examples are the author's own.

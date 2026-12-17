@@ -2,6 +2,8 @@
 
 Public example plugin showing how a regional industrial controls and automation company can use Apollo with Claude to find the right manufacturing accounts, enrich them responsibly, and map decision makers without exposing private customer data.
 
+> This is an unofficial personal example. It is not affiliated with, endorsed by or sponsored by Apollo.io or the author's employer, and the views and examples are the author's own.
+
 The example company is masked as **Example Industrial Controls Co.** The strategy is adapted from a private session about an industrial controls firm with PLC, SCADA, UL panel fabrication, and automation support capabilities. No emails, phone numbers, private company notes, or raw Apollo records are included.
 
 ## What This Repo Contains
