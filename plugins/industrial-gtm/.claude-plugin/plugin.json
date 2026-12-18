@@ -1,0 +1,10 @@
+{
+  "name": "gtm-plugins",
+  "displayName": "GTM Plugins",
+  "version": "0.2.0",
+  "description": "Unofficial example skills for an industrial controls company: pick target manufacturing accounts, plan enrichment without wasting credits, and map senior decision makers.",
+  "license": "MIT",
+  "author": {
+    "name": "Adam Blackwell"
+  }
+}

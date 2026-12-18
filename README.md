@@ -1,58 +1,102 @@
-# Apollo Industrial GTM Plugin
+> Unofficial personal example written against the Apollo.io sales-intelligence platform. Not affiliated with, endorsed by or sponsored by Apollo.io or any other company; the views and examples are the author's own.
 
-Public example plugin showing how a regional industrial controls and automation company can use Apollo with Claude to find the right manufacturing accounts, enrich them responsibly, and map decision makers without exposing private customer data.
+# GTM Plugins
 
-The example company is masked as **Example Industrial Controls Co.** The strategy is adapted from a private session about an industrial controls firm with PLC, SCADA, UL panel fabrication, and automation support capabilities. No emails, phone numbers, private company notes, or raw Apollo records are included.
+A small collection of example go-to-market plugins for Claude Code and Codex. It holds one plugin so far.
 
-## What This Repo Contains
+**Industrial GTM** (`plugins/industrial-gtm`) shows how a regional industrial controls company can use a sales-intelligence platform with Claude to pick target manufacturing accounts, enrich them without wasting credits, and map senior decision makers.
 
-- `gtm-page/index.html` - GTME-style single-page GTM guide.
-- `skills/industrial-icp-map` - Claude skill for choosing target manufacturing segments.
-- `skills/account-shortlist` - Claude skill for building a prioritized account list in Apollo.
-- `skills/enrichment-plan` - Claude skill for deciding what to enrich and when to spend credits.
-- `skills/decision-maker-map` - Claude skill for finding senior/site decision makers instead of practitioner-only contacts.
-- `sample-data/` - sanitized sample account, segment, and persona data.
-- `docs/shareable-gtm-brief.md` - directly shareable GTM brief.
-- `.claude-plugin/plugin.json` - Claude plugin metadata.
-- `.codex-plugin/plugin.json` - Codex plugin metadata for compatible plugin loaders.
+| Skill | Use it when you want |
+|---|---|
+| `industrial-icp-map` | Ranked manufacturing segments with search filters |
+| `account-shortlist` | A scored list of target accounts |
+| `enrichment-plan` | An enrichment order with a credit ceiling and a stop/go question |
+| `decision-maker-map` | Budget owners first, practitioners as influencers |
 
-## Install In Claude Code
+## Who it is for
 
-Copy the skills into a Claude Code project:
+Sales, marketing and revenue operations people at industrial services companies, and anyone who wants a worked example of skills that plan before they spend.
 
-```bash
-mkdir -p .claude/skills
-cp -R skills/* .claude/skills/
-```
+## The credit-safety rule
 
-Then ask Claude:
+Searching and planning are free. Enrichment spends credits. Before any step that spends credits, the skills state how many records and the maximum credits, then wait for an explicit yes. One yes covers one batch. No yes, no spend.
+
+## Install
+
+### Claude Code
+
+Inside Claude Code:
 
 ```text
-Use industrial-icp-map and account-shortlist to build a target account list for a regional automation integrator.
+/plugin marketplace add adzuci/gtm-plugins
+/plugin install gtm-plugins@gtm-plugins
 ```
 
-## Install As A Plugin
+Or from a shell:
 
-Use the plugin folder with a Claude plugin loader that understands `.claude-plugin/plugin.json`, or install the skills individually as filesystem skills. Each skill is self-contained.
+```bash
+claude plugin marketplace add adzuci/gtm-plugins
+claude plugin install gtm-plugins@gtm-plugins
+```
 
-## Apollo Usage Pattern
+Skills then appear as `/gtm-plugins:industrial-icp-map` and so on.
 
-1. Start with the company's real capabilities, not a generic ICP.
-2. Pick manufacturing categories where downtime, documentation, controls reliability, and local support matter.
-3. Use Apollo to validate account and title density before committing to the motion.
-4. Enrich companies before people, and ask before spending credits.
-5. Search for senior/site leadership first. Treat controls engineers and validation roles as influencers unless the user explicitly asks for implementers.
+To use the skills without the plugin system, copy them into a project:
 
-## Public Data Policy
+```bash
+git clone https://github.com/adzuci/gtm-plugins.git
+mkdir -p .claude/skills
+cp -R gtm-plugins/plugins/industrial-gtm/skills/* .claude/skills/
+```
 
-This repository intentionally excludes:
+### Codex
 
-- emails
-- phone numbers
-- full contact exports
-- private session transcript text
-- the original company name
-- account notes that imply a private customer relationship
+Copy the same skill folders into your Codex skills directory and start a new session:
 
-Public company names in the sample data are used only as example target accounts for a generic industrial automation motion.
+```bash
+git clone https://github.com/adzuci/gtm-plugins.git
+mkdir -p ~/.codex/skills
+cp -R gtm-plugins/plugins/industrial-gtm/skills/* ~/.codex/skills/
+```
 
+`plugins/industrial-gtm/.codex-plugin/plugin.json` carries the plugin metadata for loaders that read it.
+
+More detail, including use in a chat project, is in [docs/INSTALL.md](docs/INSTALL.md).
+
+## Example prompts
+
+```text
+Use industrial-icp-map: we build UL panels and do PLC and SCADA work within two hours of Portland, Maine. Which segments should we target?
+```
+
+```text
+Use account-shortlist with the sample data to rank ten target accounts and name the four to enrich first.
+```
+
+```text
+Use enrichment-plan for those four accounts with a 40-credit budget, then decision-maker-map for the top one.
+```
+
+## What is in the repository
+
+- `.claude-plugin/marketplace.json` - marketplace manifest listing the plugins.
+- `plugins/industrial-gtm/skills/` - the four skills.
+- `plugins/industrial-gtm/sample-data/` - fictional segments, accounts and personas.
+- `gtm-page/index.html` - one-page guide, also served from `index.html`.
+- `docs/shareable-gtm-brief.md` - the same playbook as a brief.
+- `scripts/validate.py` and `tests/` - checks for the JSON, the skills and the pages.
+
+## Sample data
+
+Every company in the sample data and docs is fictional and uses a reserved `.example` domain. The example company is `Example Industrial Controls Co.` There are no emails, phone numbers, named people or platform exports here, and none should be added.
+
+## Checks
+
+```bash
+python3 scripts/validate.py
+python3 -m unittest discover tests
+```
+
+## License
+
+MIT. See [LICENSE](LICENSE).

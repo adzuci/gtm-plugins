@@ -1,0 +1,16 @@
+{
+  "name": "gtm-plugins",
+  "description": "Unofficial example go-to-market plugins for Claude Code and Codex.",
+  "owner": {
+    "name": "Adam Blackwell"
+  },
+  "plugins": [
+    {
+      "name": "gtm-plugins",
+      "source": "./plugins/industrial-gtm",
+      "description": "Industrial GTM: pick target manufacturing accounts, plan enrichment without wasting credits, and map senior decision makers.",
+      "version": "0.2.0",
+      "license": "MIT"
+    }
+  ]
+}
